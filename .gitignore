@@ -1,10 +1,11 @@
 
-# Virtual environment
+# Virtual environments
 .venv/
+.venv312/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
 
 # Environment variables and secrets
 .env
@@ -12,10 +13,15 @@ __pycache__/
 # IDE settings
 .idea/
 
-# Uploaded documents
+# Uploaded documents and vector database
 uploads/
+chroma_db/
 
-# Testing
+# Testing and coverage
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Ignore old standalone test scripts in project root
+/test_*.py
+/check_gemini_key.py
